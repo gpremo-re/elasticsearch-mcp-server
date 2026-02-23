@@ -36,6 +36,19 @@ Add to your `.mcp.json`:
 }
 ```
 
+### Sample prompts
+
+Once connected, try asking Claude things like:
+
+- "What indices do I have? Pick the most interesting one and tell me what fields are available."
+- "Search the `logs` index for timeout errors in the last 24 hours and summarize what's going wrong."
+- "Which users have the most failed login attempts? Break it down by country."
+- "Find all documents mentioning 'rate limit' and show me the top 5 with highlights."
+- "How many orders were placed each month this year? Plot the trend."
+- "Compare how often these product names appear across the catalog: 'widget', 'gadget', 'gizmo', 'doohickey'."
+- "Pull up document `abc-123` and give me a plain-English summary."
+- "What are the most common values in the `status` field? Are any of them suspicious?"
+
 ## Tools
 
 ### `list_indices`
